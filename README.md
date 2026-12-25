@@ -113,15 +113,14 @@ Full docs at **[docs.cervant.net](https://docs.cervant.net/)**.
 
 <br/>
 
-Cloud news in Spanish: official AWS announcements translated and summarized every hour, always linked to the source. **100% serverless on AWS.**
+Cloud news in Spanish: official AWS announcements translated and summarized every hour, always linked to the source. **100% serverless: AWS for the platform, OpenRouter for the LLM.**
 <br/>
-<em>EventBridge Scheduler → Lambda → DynamoDB Streams · LLM summaries with an automatic fidelity check · S3 + CloudFront · OpenTofu with plan, approval and apply · GitHub OIDC, no long-lived keys</em>
+<em>EventBridge Scheduler → Lambda → DynamoDB Streams · Claude Haiku via OpenRouter, with an automatic fidelity check · S3 + CloudFront · OpenTofu with plan, approval and apply · GitHub OIDC, no AWS access keys</em>
 
 <br/><br/>
 
 <a href="https://noticias.enlanube.dev"><img src="https://img.shields.io/badge/noticias.enlanube.dev-FF9900?style=for-the-badge&labelColor=0D1117" alt="Site"/></a>
 <a href="https://github.com/enlanube-dev/noticias"><img src="https://img.shields.io/badge/source-enlanube--dev%2Fnoticias-8B949E?style=for-the-badge&logo=github&labelColor=0D1117" alt="Source"/></a>
-<a href="https://github.com/enlanube-dev/noticias/actions/workflows/infra.yml"><img src="https://github.com/enlanube-dev/noticias/actions/workflows/infra.yml/badge.svg?branch=master" alt="infra"/></a>
 
 <br/><br/>
 
